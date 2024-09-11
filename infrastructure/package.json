@@ -1,0 +1,15 @@
+{
+	"private": true,
+	"type": "module",
+	"dependencies": {
+		"aws-cdk-lib": "^2",
+		"confbox": "^0.3"
+	},
+	"devDependencies": {
+		"@aws-sdk/client-ssm": "^3",
+		"@tsconfig/strictest": "^2",
+		"@types/node": "^24",
+		"aws-cdk": "^2",
+		"typescript": "^7"
+	}
+}
